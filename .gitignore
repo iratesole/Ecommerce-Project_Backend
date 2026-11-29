@@ -1,0 +1,12 @@
+node_modules
+images/
+ecommerce-backend-1.zip 
+ecommerce-backend-2.zip
+ecommerce-backend-3.zip
+ecommerce-backend-1/
+dist/
+.DS_Store
+.env
+dist
+*.zip
+
